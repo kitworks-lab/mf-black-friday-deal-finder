@@ -1,0 +1,6 @@
+[
+  { "file": "1-deals.jpg", "path": "#/", "viewport": { "width": 1280, "height": 800 }, "shows": "Landing board with verification summary, filters, diverse top picks, the watchdog flags strip and cross-store deals" },
+  { "file": "2-filtered-compare.jpg", "path": "#/?minDiscount=30&verdict=all-time-low", "viewport": { "width": 1280, "height": 800 }, "shows": "Active discount and verdict filters with updated count and multi-store deals" },
+  { "file": "3-deal-detail.jpg", "path": "#/deal/lg-c6-oled-65-amazon", "viewport": { "width": 1280, "height": 800 }, "shows": "Deal detail with SVG price benchmark, verdict evidence and a cross-store check where Amazon beats Best Buy by $170" },
+  { "file": "4-mobile.jpg", "path": "#/?category=Audio", "viewport": { "width": 390, "height": 844 }, "shows": "Phone layout with search, all five filters in a 2-column grid and stacked deal cards" }
+]
