@@ -6,6 +6,12 @@
 
 Real, live-verified Black Friday 2026 deal finder with honest price-history verdicts, cross-store price comparisons, instant search & filtering, and zero-dependency static architecture.
 
+## Verified snapshot
+
+- 48 deals from 11 stores, checked Nov 27, 2026 between 10:51 and 10:54 UTC
+- 17 verified all-time lows, 10 flagged routine/inflated offers, and 10 cross-store comparison groups
+- First load is 6 files and about 9.4 KB gzip-9; the deal catalog and detail/compare views load on demand
+
 ## Run it
 
 ```sh

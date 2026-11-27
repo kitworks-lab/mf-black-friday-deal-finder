@@ -69,7 +69,7 @@ export function watchdog(deals) {
   const flagged = deals.filter((deal) => VERDICTS[deal.verdict].rank < 3);
   const inflated = flagged.filter((deal) => deal.verdict === 'inflated-skip').sort((a, b) => b.was / b.typicalStreet - a.was / a.typicalStreet)[0];
   const routine = flagged.filter((deal) => deal.verdict === 'routine-sale').sort((a, b) => honestDiscount(a) - honestDiscount(b))[0];
-  return `<section class="watch" aria-label="Watchdog flags"><h2>Watchdog flags <small>skip / routine</small></h2>${[inflated, routine].filter(Boolean).map((deal) => `<a href="#/deal/${deal.id}">${badge(deal)} <b>${esc(deal.title)} · ${esc(deal.store)}</b> <span>${esc(deal.verdictNote)}</span></a>`).join('')}<a class="more" href="#/?verdict=flagged">View ${flagged.length} flagged →</a></section>`;
+  return `<section class="watch" aria-label="Watchdog flags"><h2>Watchdog flags <small>skip / routine</small></h2>${[inflated, routine].filter(Boolean).map((deal) => `<a href="#/deal/${deal.id}" title="${esc(deal.verdictNote)}">${badge(deal)} <b>${esc(deal.title)} · ${esc(deal.store)}</b> <span class="watch-note">${esc(deal.verdictNote)}</span></a>`).join('')}<a class="more" href="#/?verdict=flagged">View ${flagged.length} flagged →</a></section>`;
 }
 
 export function card(deal, shortlisted) {
